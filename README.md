@@ -123,6 +123,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Miscellaneous
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel): MIT-licensed, self-hosted AI API gateway and token relay written in Go and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 - [Error Handling](https://blog.golang.org/error-handling-and-go): A blog post that discusses error handling techniques in Go.
 - [Go Best Practices](https://dave.cheney.net/practical-go/presentations/qcon-china.html): A collection of Go best practices and tips by Dave Cheney.
 - [Go Design Patterns](https://github.com/tmrts/go-patterns): A repository that contains various design patterns implemented in Go.
